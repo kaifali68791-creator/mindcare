@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mood Check-in – MindCare</title>
+  <meta name="description" content="A gentle space to reflect on how you feel – MindCare." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="../index.html" aria-label="MindCare home">
+        <span class="brand__mark" aria-hidden="true">M</span>
+        <span class="brand__text">MindCare<small>Student Mental Health Support</small></span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="mood-checkin.html" aria-current="page">Mood Check-in</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="emergency.html">Emergency</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a class="btn btn--ghost btn--sm" href="login.html">Log in</a>
+        <a class="btn btn--primary btn--sm" href="register.html">Get Started</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="../index.html">Home</a> / Mood Check-in</p>
+        <h1>Mood check-in</h1>
+        <p>A quiet moment to notice how you're feeling. There are no right or wrong answers.</p>
+      </div>
+    </section>
+
+    <div class="page-shell">
+      <div class="container">
+        <div class="panel panel--narrow">
+          <form class="form" data-demo-form novalidate>
+            <fieldset class="form__group" style="border: 0; padding: 0; margin: 0;">
+              <legend class="form__label" style="margin-bottom: var(--space-3);">How are you feeling right now?</legend>
+              <div class="grid grid--4">
+                <label class="card" style="text-align:center; cursor:pointer;">
+                  <input class="visually-hidden" type="radio" name="mood" value="low" />
+                  <span style="font-size:1.75rem;" aria-hidden="true">😔</span>
+                  <span class="form__hint">Low</span>
+                </label>
+                <label class="card" style="text-align:center; cursor:pointer;">
+                  <input class="visually-hidden" type="radio" name="mood" value="okay" />
+                  <span style="font-size:1.75rem;" aria-hidden="true">😐</span>
+                  <span class="form__hint">Okay</span>
+                </label>
+                <label class="card" style="text-align:center; cursor:pointer;">
+                  <input class="visually-hidden" type="radio" name="mood" value="good" />
+                  <span style="font-size:1.75rem;" aria-hidden="true">🙂</span>
+                  <span class="form__hint">Good</span>
+                </label>
+                <label class="card" style="text-align:center; cursor:pointer;">
+                  <input class="visually-hidden" type="radio" name="mood" value="great" />
+                  <span style="font-size:1.75rem;" aria-hidden="true">😄</span>
+                  <span class="form__hint">Great</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <div class="form__group">
+              <label class="form__label" for="mood-note">Anything you'd like to note? (optional)</label>
+              <textarea class="textarea" id="mood-note" name="note" placeholder="A few words about your day..."></textarea>
+            </div>
+
+            <button class="btn btn--primary btn--block" type="submit">Save check-in</button>
+            <p class="alert alert--info" data-form-note hidden></p>
+          </form>
+
+          <div class="alert alert--info" style="margin-top: var(--space-4);">
+            <span class="alert__icon" aria-hidden="true">ℹ️</span>
+            <span>This check-in is a preview only. Nothing is stored, and this is not a clinical assessment or diagnosis.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <span>&copy; <span data-year>2026</span> MindCare. A Design Thinking &amp; Innovation project.</span>
+        <span>Your Well-being Matters.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/navigation.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

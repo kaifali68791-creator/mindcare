@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Request Appointment – MindCare</title>
+  <meta name="description" content="Request a counselling appointment – MindCare." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="../index.html" aria-label="MindCare home">
+        <span class="brand__mark" aria-hidden="true">M</span>
+        <span class="brand__text">MindCare<small>Student Mental Health Support</small></span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="counsellors.html">Counsellors</a></li>
+        <li><a href="appointment.html" aria-current="page">Appointments</a></li>
+        <li><a href="emergency.html">Emergency</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a class="btn btn--ghost btn--sm" href="profile.html">Profile</a>
+        <a class="btn btn--primary btn--sm" href="../index.html">Home</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="../index.html">Home</a> / Appointments</p>
+        <h1>Request an appointment</h1>
+        <p>Tell us a little about when you'd like to visit. This preview does not submit real requests.</p>
+      </div>
+    </section>
+
+    <div class="page-shell">
+      <div class="container">
+        <div class="panel panel--narrow">
+          <form class="form" data-demo-form novalidate>
+            <div class="form__group">
+              <label class="form__label" for="appt-type">Appointment type</label>
+              <select class="select" id="appt-type" name="type">
+                <option value="">Select a type</option>
+                <option value="first">First visit</option>
+                <option value="followup">Follow-up</option>
+                <option value="urgent-guidance">Urgent guidance</option>
+              </select>
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label class="form__label" for="appt-date">Preferred date</label>
+                <input class="input" id="appt-date" name="date" type="date" />
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="appt-time">Preferred time</label>
+                <input class="input" id="appt-time" name="time" type="time" />
+              </div>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="appt-note">Anything you'd like us to know? (optional)</label>
+              <textarea class="textarea" id="appt-note" name="note" placeholder="Share only what you're comfortable with..."></textarea>
+              <span class="form__hint">Please avoid sharing sensitive personal or medical information in this preview.</span>
+            </div>
+            <button class="btn btn--primary btn--block" type="submit">Request Appointment</button>
+            <p class="alert alert--info" data-form-note hidden></p>
+          </form>
+
+          <div class="alert alert--info" style="margin-top: var(--space-4);">
+            <span class="alert__icon" aria-hidden="true">ℹ️</span>
+            <span>Preview only — no appointment is booked and no data is stored. Urgent help is available on the <a href="emergency.html">Emergency</a> page.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <span>&copy; <span data-year>2026</span> MindCare. A Design Thinking &amp; Innovation project.</span>
+        <span>Your Well-being Matters.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/navigation.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

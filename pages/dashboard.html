@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard – MindCare</title>
+  <meta name="description" content="Your MindCare dashboard overview." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="../index.html" aria-label="MindCare home">
+        <span class="brand__mark" aria-hidden="true">M</span>
+        <span class="brand__text">MindCare<small>Student Mental Health Support</small></span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="dashboard.html" aria-current="page">Dashboard</a></li>
+        <li><a href="mood-checkin.html">Mood Check-in</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="appointment.html">Appointments</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a class="btn btn--ghost btn--sm" href="profile.html">Profile</a>
+        <a class="btn btn--primary btn--sm" href="../index.html">Home</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="../index.html">Home</a> / Dashboard</p>
+        <h1>Your overview</h1>
+        <p>A calm snapshot of your well-being journey. This dashboard is a preview — your personal data will appear here in a later stage.</p>
+      </div>
+    </section>
+
+    <div class="page-shell">
+      <div class="container">
+        <div class="grid grid--3">
+          <article class="card card--interactive">
+            <div class="card__icon" aria-hidden="true">📈</div>
+            <h3 class="card__title">Mood Check-in</h3>
+            <p class="card__text">Reflect on how you've been feeling lately.</p>
+            <a class="card__link" href="mood-checkin.html">Check in →</a>
+          </article>
+          <article class="card card--interactive">
+            <div class="card__icon" aria-hidden="true">📅</div>
+            <h3 class="card__title">Appointments</h3>
+            <p class="card__text">Request and plan counselling visits.</p>
+            <a class="card__link" href="appointment.html">View →</a>
+          </article>
+          <article class="card card--interactive">
+            <div class="card__icon" aria-hidden="true">📚</div>
+            <h3 class="card__title">Resources</h3>
+            <p class="card__text">Handy reads for everyday well-being.</p>
+            <a class="card__link" href="resources.html">Explore →</a>
+          </article>
+        </div>
+
+        <div class="alert alert--info" style="margin-top: var(--space-5);">
+          <span class="alert__icon" aria-hidden="true">ℹ️</span>
+          <span>This is a design preview. No personal or sensitive information is collected or stored at this stage.</span>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__bottom">
+        <span>&copy; <span data-year>2026</span> MindCare. A Design Thinking &amp; Innovation project.</span>
+        <span>Your Well-being Matters.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/navigation.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

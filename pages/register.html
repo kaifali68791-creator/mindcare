@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Get Started – MindCare</title>
+  <meta name="description" content="Create your MindCare account – Student Mental Health Support System." />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/responsive.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="../index.html" aria-label="MindCare home">
+        <span class="brand__mark" aria-hidden="true">M</span>
+        <span class="brand__text">MindCare<small>Student Mental Health Support</small></span>
+      </a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+        <span aria-hidden="true">☰</span>
+      </button>
+      <ul class="nav__links" id="nav-links">
+        <li><a href="../index.html">Home</a></li>
+        <li><a href="support.html">Support</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="counsellors.html">Counsellors</a></li>
+        <li><a href="emergency.html">Emergency</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a class="btn btn--ghost btn--sm" href="login.html">Log in</a>
+        <a class="btn btn--primary btn--sm" href="register.html" aria-current="page">Get Started</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="auth-wrap">
+      <div class="panel auth-card">
+        <div class="auth-card__head">
+          <span class="brand__mark" aria-hidden="true">M</span>
+          <h1>Create your account</h1>
+          <p>Start your well-being journey with MindCare.</p>
+        </div>
+
+        <form class="form" data-demo-form novalidate>
+          <div class="form__group">
+            <label class="form__label" for="reg-name">Name</label>
+            <input class="input" id="reg-name" name="name" type="text" autocomplete="name" placeholder="Your name" />
+            <span class="form__hint">A display name is enough — no sensitive details needed.</span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="reg-email">Email</label>
+            <input class="input" id="reg-email" name="email" type="email" autocomplete="email" placeholder="you@college.edu" />
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="reg-password">Password</label>
+            <input class="input" id="reg-password" name="password" type="password" autocomplete="new-password" placeholder="Create a password" />
+          </div>
+          <button class="btn btn--primary btn--block" type="submit">Get Started</button>
+          <p class="alert alert--info" data-form-note hidden></p>
+        </form>
+
+        <div class="divider">Already have an account?</div>
+        <a class="btn btn--secondary btn--block" href="login.html">Log in</a>
+      </div>
+    </div>
+  </main>
+
+  <script src="../js/navigation.js"></script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
